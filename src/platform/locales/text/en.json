@@ -10623,5 +10623,8 @@
   "Distinct": "Distinct",
   "Nulls": "Nulls",
   "Avg": "Avg",
-  "Median": "Median"
+  "Median": "Median",
+  "Show Table of Contents": "Show Table of Contents",
+  "Pin Table of Contents": "Pin Table of Contents",
+  "Unpin Table of Contents": "Unpin Table of Contents"
 }

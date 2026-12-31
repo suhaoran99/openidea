@@ -17339,5 +17339,8 @@
   "Distinct": "去重计数",
   "Nulls": "空值数",
   "Avg": "平均值",
-  "Median": "中位数"
+  "Median": "中位数",
+  "Show Table of Contents": "显示目录",
+  "Pin Table of Contents": "固定目录",
+  "Unpin Table of Contents": "取消固定目录"
 }
